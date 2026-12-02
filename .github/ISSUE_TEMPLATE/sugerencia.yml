@@ -1,0 +1,31 @@
+name: 💡 Enviar una sugerencia
+description: Una idea, algo que cambiarías o una función que te gustaría
+title: "[Idea] "
+labels: ["sugerencia"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: ¿Qué te gustaría?
+      placeholder: "Ej.: Poder ordenar mis favoritos por artista."
+    validations:
+      required: true
+  - type: textarea
+    id: porque
+    attributes:
+      label: ¿Por qué te ayudaría?
+      description: Opcional, pero me ayuda a priorizar.
+  - type: dropdown
+    id: gusto
+    attributes:
+      label: En general, ¿qué te parece Sonora hasta ahora?
+      options:
+        - Me encanta
+        - Me gusta
+        - Normal
+        - No me convence
+  - type: textarea
+    id: capturas
+    attributes:
+      label: Capturas o ejemplos
+      description: Opcional. Si viste algo parecido en otra app, cuéntalo.

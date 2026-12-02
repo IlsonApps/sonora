@@ -1,0 +1,49 @@
+name: 🐞 Reportar un problema
+description: Algo no funciona como debería
+title: "[Problema] "
+labels: ["problema"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ¡Gracias por avisar! Cuanto más detalle, más rápido lo arreglo.
+  - type: textarea
+    id: que
+    attributes:
+      label: ¿Qué pasó?
+      description: Cuéntalo con tus palabras.
+      placeholder: "Ej.: Al tocar una canción del álbum X se queda cargando y no suena."
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: ¿Cómo hago para que pase?
+      description: Los pasos que seguiste, si los recuerdas.
+      placeholder: |
+        1. Busqué "..."
+        2. Toqué la primera canción
+        3. ...
+  - type: input
+    id: cancion
+    attributes:
+      label: Canción, álbum o artista (si aplica)
+      placeholder: "Ej.: Hello - Adele"
+  - type: input
+    id: telefono
+    attributes:
+      label: Tu teléfono y versión de Android
+      placeholder: "Ej.: Samsung A54, Android 14"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versión de Sonora
+      description: Está al final de Ajustes.
+      placeholder: "Ej.: 1.0.0"
+  - type: textarea
+    id: capturas
+    attributes:
+      label: Capturas o video
+      description: Arrastra aquí una captura de pantalla si puedes. Ayuda muchísimo.
