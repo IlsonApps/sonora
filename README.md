@@ -73,6 +73,18 @@ Esta es una **versión de prueba** y la estoy mejorando con lo que me cuentan. N
 </details>
 
 <details>
+<summary><b>Tengo un Xiaomi, Redmi o POCO y no se descarga / no instala</b></summary>
+<br/>
+
+1. Al descargar, el navegador puede avisar que *"este tipo de archivo puede dañar tu dispositivo"*: toca **Descargar de todos modos** (si tocas *Cancelar*, el archivo no se guarda).
+2. Abre el APK desde la notificación de descarga o desde **Archivos → Descargas**.
+3. Si pide permiso, activa **Permitir desde esta fuente** para esa app (Chrome o Archivos) y vuelve atrás.
+4. HyperOS analizará la app unos segundos; si muestra un aviso de seguridad, toca **Continuar / Instalar de todos modos**.
+
+Si aun así no se instala, [cuéntame qué mensaje aparece](../../issues/new?template=problema.yml) (con una captura si puedes).
+</details>
+
+<details>
 <summary><b>Play Protect dice que la app es desconocida</b></summary>
 <br/>Es normal en apps que no vienen de Play Store. Toca <i>Más detalles → Instalar de todos modos</i>.
 </details>
